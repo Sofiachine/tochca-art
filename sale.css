@@ -1,0 +1,658 @@
+/* =========================================================
+   СТРАНИЦА "ПРОДАЖА КАРТИН" — ПОЛНЫЙ ЧИСТЫЙ CSS
+   ========================================================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #eef1f0;
+}
+
+.sale-page {
+    background: #eef1f0;
+    min-height: 100vh;
+    padding: 40px 20px 80px;
+    box-sizing: border-box;
+    color: #29231e;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sale-page .page-title {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 0 auto 40px;
+    color: #29231e;
+    font-family: Georgia, serif;
+}
+
+/* Общая карточка: фото + текст */
+.sale-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+/* Большой белый квадрат с оранжевой подсветкой */
+.sale-image-box {
+    width: 680px;
+    height: 680px;
+    max-width: 100%;
+    flex-shrink: 0;
+
+    background: #ffffff;
+    border-radius: 26px;
+    padding: 22px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+        0 24px 55px rgba(233, 155, 115, 0.50),
+        0 10px 24px rgba(233, 155, 115, 0.30),
+        0 0 0 1px rgba(233, 155, 115, 0.25);
+
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.sale-image-box:hover {
+    transform: translateY(-6px);
+    box-shadow:
+        0 32px 70px rgba(233, 155, 115, 0.65),
+        0 14px 30px rgba(233, 155, 115, 0.40),
+        0 0 0 1px rgba(233, 155, 115, 0.45);
+}
+
+/* ===== СЛАЙДЕР ВНУТРИ БЕЛОГО КВАДРАТА ===== */
+
+.sale-slider {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.sale-slider .slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+
+    opacity: 0;
+    transform: scale(0.98);
+    transition: opacity 0.45s ease, transform 0.45s ease;
+
+    pointer-events: none;
+    border-radius: 14px;
+}
+
+.sale-slider .slide.active {
+    opacity: 1;
+    transform: scale(1);
+    pointer-events: auto;
+}
+
+/* Стрелки */
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+
+    background: rgba(255, 255, 255, 0.85);
+    color: #29231e;
+    font-size: 32px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: 0 6px 18px rgba(233, 155, 115, 0.45);
+    transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.slider-btn:hover {
+    background: #e99b73;
+    transform: translateY(-50%) scale(1.08);
+    box-shadow: 0 10px 24px rgba(233, 155, 115, 0.65);
+}
+
+.slider-btn.prev { left: 14px; }
+.slider-btn.next { right: 14px; }
+
+/* Точки */
+.slider-dots {
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3;
+
+    display: flex;
+    gap: 10px;
+}
+
+.slider-dots .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(41, 35, 30, 0.25);
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.slider-dots .dot.active {
+    background: #e99b73;
+    transform: scale(1.25);
+}
+
+/* Правая колонка с текстом */
+.sale-info {
+    flex: 1;
+    min-width: 280px;
+    max-width: 450px;
+}
+
+.sale-name {
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 0 0 10px;
+    color: #29231e;
+}
+
+.sale-size {
+    font-size: 1rem;
+    color: #777;
+    margin: 0 0 20px;
+}
+
+.sale-price {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #e99b73;
+    margin: 0 0 20px;
+}
+
+.sale-desc {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #444;
+    margin: 0 0 30px;
+}
+
+/* Кнопка КУПИТЬ — большая */
+.sale-button {
+    display: inline-block;
+    padding: 24px 72px;
+
+    background: linear-gradient(180deg, #f0a47e 0%, #e99b73 100%);
+    color: #29231e;
+
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1.45rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    border: none;
+    cursor: pointer;
+
+    box-shadow:
+        0 16px 36px rgba(233, 155, 115, 0.55),
+        0 6px 14px rgba(0, 0, 0, 0.14),
+        inset 0 1px 0 rgba(255, 255, 255, 0.55);
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.sale-button:hover {
+    background: linear-gradient(180deg, #f5b08d 0%, #f0a47e 100%);
+    transform: translateY(-4px) scale(1.04);
+    box-shadow:
+        0 24px 50px rgba(233, 155, 115, 0.70),
+        0 8px 18px rgba(0, 0, 0, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.sale-button:active {
+    transform: translateY(0) scale(0.99);
+    box-shadow:
+        0 8px 18px rgba(233, 155, 115, 0.5),
+        inset 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== МОДАЛЬНОЕ ОКНО "СВЯЗАТЬСЯ" ===== */
+
+.contact-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(41, 35, 30, 0.65);
+    backdrop-filter: blur(6px);
+
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.35s ease, visibility 0.35s ease;
+}
+
+.contact-modal.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Большой белый квадрат — новая фишка: чёткий контур + глубокая тень */
+.contact-box {
+    position: relative;
+    width: 560px;
+    height: 560px;
+    max-width: calc(100vw - 40px);
+    max-height: calc(100vh - 40px);
+
+    background: #ffffff;
+    border-radius: 30px;
+    padding: 60px 50px;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 44px;
+
+    /* тонкая светлая рамка + глубокая тёмная тень (без оранжевого свечения) */
+    border: 1px solid rgba(0, 0, 0, 0.06);
+
+    box-shadow:
+        0 30px 70px rgba(0, 0, 0, 0.38),
+        0 12px 30px rgba(0, 0, 0, 0.22),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+    transform: scale(0.85) translateY(20px);
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.contact-modal.open .contact-box {
+    transform: scale(1) translateY(0);
+}
+
+/* Заголовок */
+.contact-title {
+    margin: 0;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 3rem;
+    font-weight: 400;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: #29231e;
+
+    text-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.16),
+        0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* Телефон — больше отступа сверху */
+.contact-phone {
+    margin-top: 6px;
+    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    font-size: 2.4rem;
+    font-weight: 600;
+    color: #29231e;
+    text-decoration: none;
+    letter-spacing: 1px;
+    white-space: nowrap;
+
+    text-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.14),
+        0 6px 14px rgba(0, 0, 0, 0.07);
+
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.contact-phone:hover {
+    transform: scale(1.04);
+    color: #e99b73;
+}
+
+/* Соцсети — ещё больше воздуха */
+.contact-socials {
+    display: flex;
+    gap: 40px;
+    margin-top: 14px;
+}
+
+/* Круглые кнопки соцсетей */
+.social-link {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+    border: 2px solid rgba(41, 35, 30, 0.08);
+
+    box-shadow:
+        0 12px 26px rgba(0, 0, 0, 0.18),
+        0 4px 10px rgba(0, 0, 0, 0.10),
+        inset 0 2px 4px rgba(255, 255, 255, 0.6);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.social-link img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.social-link:hover {
+    transform: translateY(-8px) scale(1.08);
+    border-color: rgba(233, 155, 115, 0.6);
+    box-shadow:
+        0 22px 44px rgba(0, 0, 0, 0.24),
+        0 10px 20px rgba(0, 0, 0, 0.14),
+        inset 0 2px 4px rgba(255, 255, 255, 0.6);
+}
+
+.social-link:hover img {
+    transform: scale(1.12);
+}
+/* ===== АДАПТИВ ===== */
+
+@media (max-width: 1200px) {
+    .sale-image-box {
+        width: 540px;
+        height: 540px;
+    }
+    .sale-card {
+        gap: 35px;
+    }
+}
+
+@media (max-width: 900px) {
+    .sale-image-box {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        padding: 18px;
+    }
+
+    .sale-info {
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .sale-button {
+        width: 100%;
+        text-align: center;
+        padding: 22px 40px;
+    }
+}
+/* Крестик закрытия */
+.contact-close {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+
+    background: #f7f2ec;
+    color: #29231e;
+    font-size: 28px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.contact-close:hover {
+    background: #e99b73;
+    transform: rotate(90deg) scale(1.08);
+}
+
+@media (max-width: 600px) {
+    .contact-box {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        padding: 40px 24px;
+        gap: 22px;
+    }
+
+    .contact-title {
+        font-size: 2.1rem;
+        letter-spacing: 4px;
+    }
+
+    .contact-phone {
+        font-size: 1.5rem;
+    }
+
+    .social-link {
+        width: 86px;
+        height: 86px;
+    }
+
+    .social-link img {
+        width: 44px;
+        height: 44px;
+    }
+
+}
+/* =========================================================
+   АДАПТИВ ДЛЯ ТЕЛЕФОНОВ — ПРОДАЖА КАРТИН
+   ========================================================= */
+
+/* Планшеты */
+@media (max-width: 1200px) {
+    .sale-image-box {
+        width: 540px;
+        height: 540px;
+    }
+
+    .sale-card {
+        gap: 35px;
+    }
+}
+
+/* Крупные телефоны / небольшие планшеты */
+@media (max-width: 900px) {
+    .sale-page {
+        padding: 30px 16px 60px;
+    }
+
+    .sale-page .page-title {
+        font-size: 1.8rem;
+        margin-bottom: 28px;
+    }
+
+    .sale-card {
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .sale-image-box {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        padding: 16px;
+        border-radius: 22px;
+    }
+
+    .sale-slider {
+        border-radius: 14px;
+    }
+
+    .sale-info {
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .sale-name {
+        font-size: 1.45rem;
+    }
+
+    .sale-size {
+        font-size: 0.95rem;
+        margin-bottom: 14px;
+    }
+
+    .sale-price {
+        font-size: 1.6rem;
+        margin-bottom: 14px;
+    }
+
+    .sale-desc {
+        font-size: 0.95rem;
+        line-height: 1.55;
+        margin-bottom: 22px;
+    }
+
+    .sale-button {
+        width: 100%;
+        text-align: center;
+        padding: 20px 30px;
+        font-size: 1.2rem;
+    }
+
+    /* Стрелки слайдера чуть компактнее */
+    .slider-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 26px;
+    }
+
+    .slider-btn.prev { left: 10px; }
+    .slider-btn.next { right: 10px; }
+}
+
+/* Телефоны */
+@media (max-width: 520px) {
+    .sale-page {
+        padding: 22px 12px 50px;
+    }
+
+    .sale-page .page-title {
+        font-size: 1.5rem;
+        margin-bottom: 22px;
+    }
+
+    .sale-image-box {
+        padding: 12px;
+        border-radius: 18px;
+        box-shadow:
+            0 16px 36px rgba(233, 155, 115, 0.45),
+            0 6px 16px rgba(233, 155, 115, 0.25);
+    }
+
+    .sale-name {
+        font-size: 1.25rem;
+    }
+
+    .sale-price {
+        font-size: 1.4rem;
+    }
+
+    .sale-desc {
+        font-size: 0.9rem;
+    }
+
+    .sale-button {
+        padding: 16px 22px;
+        font-size: 1.05rem;
+        letter-spacing: 1px;
+    }
+
+    .slider-btn {
+        width: 34px;
+        height: 34px;
+        font-size: 22px;
+    }
+
+    .slider-dots {
+        bottom: 12px;
+        gap: 8px;
+    }
+
+    .slider-dots .dot {
+        width: 9px;
+        height: 9px;
+    }
+
+    /* Окно "СВЯЗАТЬСЯ" */
+    .contact-box {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+        padding: 34px 20px;
+        gap: 20px;
+        border-radius: 24px;
+    }
+
+    .contact-title {
+        font-size: 1.8rem;
+        letter-spacing: 3px;
+    }
+
+    .contact-phone {
+        font-size: 1.35rem;
+    }
+
+    .contact-socials {
+        gap: 22px;
+    }
+
+    .social-link {
+        width: 78px;
+        height: 78px;
+    }
+
+    .social-link img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .contact-close {
+        top: 12px;
+        right: 14px;
+        width: 38px;
+        height: 38px;
+        font-size: 24px;
+    }
+}

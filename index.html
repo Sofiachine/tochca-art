@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Точка. Art — Художественная мастерская</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="sale.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">Точка. Art</a>
+        <nav class="navigation">
+            <a href="index.html">О НАС</a>
+            <a href="classes.html">ЗАНЯТИЯ</a>
+            <a href="activity.html">НАША ДЕЯТЕЛЬНОСТЬ</a>
+            <a href="sale.html">ПРОДАЖА КАРТИН</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ГЛАВНЫЙ ЭКРАН -->
+
+        <section class="hero" id="classes">
+
+            <div class="hero-picture">
+                <video class="fox-video" poster="images/лиса.jpg" muted loop playsinline preload="none">
+                    <source src="images/лиса.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="hero-info">
+
+                <div class="hero-heading">
+                    <div class="hero-title">ЗАПИСАТЬСЯ</div>
+                    <div class="hero-subtitle">НА</div>
+                </div>
+
+                <button type="button" class="hero-button" id="openContactHero">
+                    ПРОБНЫЙ УРОК
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- ПРЕПОДАВАТЕЛЬ -->
+
+        <section class="about" id="about">
+            <div class="teacher reveal">
+                <img
+                    src="images/марина.jpg"
+                    alt="Марина Викторовна Чиненова"
+                    class="teacher-photo"
+                >
+                <p class="teacher-name">Марина Викторовна Чиненова</p>
+            </div>
+
+            <div class="about-text reveal delay-2">
+                <p>
+                    Я являюсь преподавателем с более чем 20 - летнем стажем
+                    художественных дисциплин Детской школы искусств, имею
+                    высшее образование и высшую профессиональную категорию.
+                    Являюсь участником фестивалей и победителем многочисленных
+                    конкурсов для педагогов. В качестве преподавателя
+                    веду такие предметы, как живопись, рисунок,
+                    станковая композиция, декоративно-прикладное
+                    искусство, скульптура и история искусств.
+                </p>
+
+                <p>
+                    Подготовила учащихся к поступлению
+                    в высшие и средние учебные заведения;
+                    мои ученики — победители международных,
+                    всероссийских, областных и городских
+                    конкурсов.
+                </p>
+
+                <p>
+                    Увлекаюсь компьютерной графикой и видео.
+                    В художественной мастерской готовлю детей
+                    к будущей профессии, обучаю академическому
+                    рисованию, даю художественную подготовку по
+                    живописи, рисунку (графике) и скульптуре.
+                </p>
+            </div>
+        </section>
+
+        <!-- СЕРТИФИКАТЫ -->
+
+        <section class="certificates" id="activity">
+            <img src="images/благодарность.png" alt="Благодарность" class="reveal delay-1">
+            <img src="images/большое удостоверение.jpg" alt="Удостоверение" class="reveal delay-2">
+            <img src="images/международка.jpg" alt="Международный сертификат" class="reveal delay-3">
+            <img src="images/цветное письмо.jpg" alt="Почётное письмо" class="reveal delay-3">
+        </section>
+
+    </main>
+
+    <!-- ПОДВАЛ -->
+
+   <footer class="footer" id="contacts">
+
+    <div class="footer-left">
+
+        <p class="footer-phone">+7 (951) 465-91-99</p>
+        <p class="footer-phone-note">Тел./MAX/WhatsApp</p>
+
+        <p class="footer-address">
+            <strong>Где нас найти:</strong><br>
+           1 - Москва, Севастопольский проспект 5к3
+        </p>
+
+        <p class="footer-metro">
+            Метро Крымская – 5 минут<br>
+            Метро Верхние котлы – 11–15 минут<br>
+            Метро Нагатинская – 21–30 минут
+        </p>
+
+        <p class="footer-address-second">
+            2 - Загородное шоссе, д. 8а, Москва (школа №630)
+        </p>
+
+        <div class="footer-socials">
+            <a href="hSttps://t.me/tochca_art" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Telegram">
+                <img src="images/telegram-logo (1).png" alt="Telegram">
+            </a>
+            <a href="https://vk.ru/tochca_art" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="ВКонтакте">
+                <img src="images/vk-logo.png" alt="ВКонтакте">
+            </a>
+        </div>
+
+    </div>
+
+    <div class="footer-right">
+
+        <a href="privacy.html" class="privacy">Политика конфиденциальности</a>
+
+        <p class="created">Сайт создали: Sofi</p>
+
+    </div>
+
+</footer>
+
+    <!-- ОКНО "СВЯЗАТЬСЯ" -->
+    <div class="contact-modal" id="contactModal">
+        <div class="contact-box">
+            <button class="contact-close" id="contactClose" type="button" aria-label="Закрыть">×</button>
+
+            <h2 class="contact-title">СВЯЗАТЬСЯ</h2>
+
+            <a href="tel:+79514659199" class="contact-phone">+7 (951) 465-91-99</a>
+
+            <div class="contact-socials">
+                <a href="https://t.me/tochca_art" target="_blank" rel="noopener noreferrer" class="social-link tg" aria-label="Telegram">
+                    <img src="images/telegram-logo (1).png" alt="Telegram">
+                </a>
+                <a href="https://vk.ru/tochca_art" target="_blank" rel="noopener noreferrer" class="social-link vk" aria-label="ВКонтакте">
+                    <img src="images/vk-logo.png" alt="ВКонтакте">
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const contactModal = document.getElementById('contactModal');
+        const contactClose = document.getElementById('contactClose');
+        const trialBtn = document.getElementById('openContactHero');
+
+        if (trialBtn && contactModal) {
+            trialBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                contactModal.classList.add('open');
+                document.body.style.overflow = 'hidden';
+            });
+        }
+
+        function closeContact() {
+            contactModal.classList.remove('open');
+            document.body.style.overflow = '';
+        }
+
+        if (contactClose) {
+            contactClose.addEventListener('click', closeContact);
+        }
+
+        if (contactModal) {
+            contactModal.addEventListener('click', (e) => {
+                if (e.target === contactModal) closeContact();
+            });
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && contactModal && contactModal.classList.contains('open')) {
+                closeContact();
+            }
+        });
+    });
+    </script>
+<!-- ПОЛНОЭКРАННЫЙ ПРОСМОТР СЕРТИФИКАТОВ -->
+<div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Закрыть">×</button>
+    <img src="" alt="" class="lightbox-img" id="lightboxImg">
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const certs = document.querySelectorAll('.certificates img');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    if (!certs.length || !lightbox) return;
+
+    certs.forEach((img) => {
+        img.addEventListener('click', () => {
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightbox.classList.add('open');
+            document.body.style.overflow = 'hidden';
+        });
+    });
+
+    function closeLightbox() {
+        lightbox.classList.remove('open');
+        document.body.style.overflow = '';
+    }
+
+    if (lightboxClose) {
+        lightboxClose.addEventListener('click', closeLightbox);
+    }
+
+    lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) closeLightbox();
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && lightbox.classList.contains('open')) {
+            closeLightbox();
+        }
+    });
+});
+</script>
+</body>
+</html>

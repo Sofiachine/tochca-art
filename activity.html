@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наша деятельность — Точка. Art</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="activity.css">
+</head>
+<body>
+
+    <!-- ШАПКА — как на главной и на занятиях -->
+    <header class="header">
+        <a href="index.html" class="logo">Точка. Art</a>
+        <nav class="navigation">
+            <a href="index.html">О НАС</a>
+            <a href="classes.html">ЗАНЯТИЯ</a>
+            <a href="activity.html" class="active">НАША ДЕЯТЕЛЬНОСТЬ</a>
+            <a href="sale.html">ПРОДАЖА КАРТИН</a>
+        </nav>
+    </header>
+
+    <main class="activity-page">
+        <h1 class="page-title">Наша деятельность</h1>
+        <div class="activity-grid" id="activityGrid"></div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const grid = document.getElementById('activityGrid');
+            if (!grid) return;
+
+            const total = 61;
+            const frag = document.createDocumentFragment();
+
+            for (let i = 1; i <= total; i++) {
+                const card = document.createElement('div');
+                card.className = 'activity-card reveal';
+
+                card.innerHTML = `
+                    <div class="card-img-wrapper">
+                        <img src="images/${i}.jpg" alt="Наша деятельность — фото ${i}" loading="lazy">
+                    </div>
+                `;
+
+                frag.appendChild(card);
+            }
+
+            // После 61-й карточки — блок "СМОТРЕТЬ БОЛЬШЕ →"
+            const more = document.createElement('a');
+            more.href = 'https://vk.ru/tochca_art';
+            more.target = '_blank';          // откроется в новой вкладке
+            more.rel = 'noopener noreferrer';
+            more.className = 'activity-more reveal';
+            more.innerHTML = `СМОТРЕТЬ БОЛЬШЕ <span class="arrow">→</span>`;
+            frag.appendChild(more);
+
+            grid.appendChild(frag);
+
+            if (window.initReveal) {
+                window.initReveal();
+            }
+        });
+    </script>
+<footer class="footer" id="contacts">
+
+    <div class="footer-left">
+
+        <p class="footer-phone">+7 (951) 465-91-99</p>
+        <p class="footer-phone-note">Тел./MAX/WhatsApp</p>
+
+        <p class="footer-address">
+            <strong>Где нас найти:</strong><br>
+           1 - Москва, Севастопольский проспект 5к3
+        </p>
+
+        <p class="footer-metro">
+            Метро Крымская – 5 минут<br>
+            Метро Верхние котлы – 11–15 минут<br>
+            Метро Нагатинская – 21–30 минут
+        </p>
+
+        <p class="footer-address-second">
+           2 - Загородное шоссе, д. 8а, Москва (школа №630)
+        </p>
+
+        <div class="footer-socials">
+            <a href="https://t.me/tochca_art" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Telegram">
+                <img src="images/telegram-logo (1).png" alt="Telegram">
+            </a>
+            <a href="https://vk.ru/tochca_art" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="ВКонтакте">
+                <img src="images/vk-logo.png" alt="ВКонтакте">
+            </a>
+        </div>
+
+    </div>
+
+    <div class="footer-right">
+
+       <a href="privacy.html" class="privacy">Политика конфиденциальности</a>
+
+        <p class="created">Сайт создали: Sofi</p>
+
+    </div>
+
+</footer>
+</body>
+</html>
