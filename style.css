@@ -1564,3 +1564,252 @@ html {
         font-size: 26px;
     }
 }
+/* =========================================================
+   ФИНАЛЬНЫЙ АДАПТИВ ДЛЯ ТЕЛЕФОНОВ — ПЕРЕБИВАЕТ ВСЁ СТАРОЕ
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    /* === ШАПКА === */
+    .header {
+        flex-direction: column !important;
+        gap: 12px !important;
+        padding: 14px 18px !important;
+        min-height: auto !important;
+        height: auto !important;
+    }
+
+    .logo {
+        font-size: 34px !important;
+        letter-spacing: 1.5px !important;
+    }
+
+    .navigation {
+        width: 100% !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        margin-left: 0 !important;
+        gap: 8px 16px !important;
+    }
+
+    .navigation a {
+        font-size: 14px !important;
+        padding: 6px 2px !important;
+    }
+
+    /* === ГЛАВНЫЙ ЭКРАН === */
+    .hero {
+        flex-direction: column !important;
+        min-height: auto !important;
+        height: auto !important;
+    }
+
+    .hero-picture {
+        width: 100% !important;
+        min-height: 0 !important;
+        height: 70vw !important;
+        max-height: 420px !important;
+        flex-shrink: 0;
+    }
+
+    .hero-picture img,
+    .hero-picture video {
+        width: 100% !important;
+        height: 100% !important;
+        min-height: 0 !important;
+        object-fit: cover !important;
+    }
+
+    .hero-info {
+        width: 100% !important;
+        margin-left: 0 !important;
+        padding: 28px 18px 36px !important;
+        padding-right: 18px !important;
+        align-items: center !important;
+        gap: 24px !important;
+        box-sizing: border-box !important;
+    }
+
+    .hero-heading {
+        align-items: center !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .hero-title {
+        font-size: clamp(36px, 11vw, 64px) !important;
+        white-space: normal !important;
+        text-align: center !important;
+        line-height: 1.05 !important;
+        left: 0 !important;
+        top: 0 !important;
+        position: static !important;
+    }
+
+    .hero-subtitle {
+        font-size: clamp(32px, 9.5vw, 56px) !important;
+        white-space: normal !important;
+        text-align: center !important;
+        line-height: 1.05 !important;
+        left: 0 !important;
+        top: 0 !important;
+        position: static !important;
+    }
+
+    .hero-button,
+    .hero-info .hero-button {
+        width: 100% !important;
+        max-width: 340px !important;
+        min-width: 0 !important;
+        padding: 16px 20px !important;
+        font-size: 17px !important;
+        text-align: center !important;
+        position: static !important;
+    }
+
+    /* === ПРЕПОДАВАТЕЛЬ === */
+    .about {
+        flex-direction: column !important;
+        padding: 36px 18px 44px !important;
+        gap: 28px !important;
+        min-height: auto !important;
+    }
+
+    .teacher {
+        width: 100% !important;
+        max-width: 400px !important;
+    }
+
+    .teacher-photo {
+        width: 100% !important;
+        height: auto !important;
+        max-height: 520px !important;
+        object-fit: contain !important;
+    }
+
+    .teacher-name {
+        font-size: 19px !important;
+        margin-top: 18px !important;
+    }
+
+    .about-text {
+        width: 100% !important;
+        max-width: 100% !important;
+        font-size: 17px !important;
+        line-height: 1.55 !important;
+    }
+
+    .about-text p {
+        margin-bottom: 18px !important;
+    }
+
+    /* === СЕРТИФИКАТЫ === */
+    .certificates {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 12px !important;
+        padding: 24px 14px 32px !important;
+    }
+
+    .certificates img {
+        max-height: 210px !important;
+        padding: 6px !important;
+    }
+
+    /* === ПОДВАЛ === */
+    .footer {
+        flex-direction: column !important;
+        padding: 30px 20px !important;
+        gap: 26px !important;
+        min-height: auto !important;
+    }
+
+    .footer-left {
+        max-width: 100% !important;
+    }
+
+    .footer-phone {
+        font-size: 20px !important;
+    }
+
+    .footer-address,
+    .footer-metro,
+    .footer-address-second {
+        font-size: 15px !important;
+    }
+
+    .footer-socials {
+        gap: 14px !important;
+    }
+
+    .footer-social-link {
+        width: 56px !important;
+        height: 56px !important;
+    }
+
+    .footer-social-link img {
+        width: 32px !important;
+        height: 32px !important;
+    }
+
+    .footer-right {
+        align-items: flex-start !important;
+        text-align: left !important;
+        gap: 10px !important;
+    }
+}
+
+/* === МАЛЕНЬКИЕ ТЕЛЕФОНЫ === */
+@media (max-width: 520px) {
+    .logo {
+        font-size: 28px !important;
+    }
+
+    .navigation a {
+        font-size: 12.5px !important;
+    }
+
+    .hero-title {
+        font-size: clamp(32px, 12vw, 52px) !important;
+    }
+
+    .hero-subtitle {
+        font-size: clamp(28px, 10vw, 44px) !important;
+    }
+
+    .about-text {
+        font-size: 16px !important;
+    }
+
+    .certificates img {
+        max-height: 170px !important;
+    }
+
+    .footer-phone {
+        font-size: 18px !important;
+    }
+
+    .footer-address,
+    .footer-metro,
+    .footer-address-second {
+        font-size: 14px !important;
+    }
+
+    .lightbox {
+        padding: 14px !important;
+    }
+
+    .lightbox-img {
+        max-width: 94vw !important;
+        max-height: 84vh !important;
+        padding: 10px !important;
+        border-radius: 12px !important;
+    }
+
+    .lightbox-close {
+        top: 12px !important;
+        right: 14px !important;
+        width: 40px !important;
+        height: 40px !important;
+        font-size: 26px !important;
+    }
+}
