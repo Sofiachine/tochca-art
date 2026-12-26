@@ -1,0 +1,99 @@
+/* =========================================================
+   СТРАНИЦА "ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ"
+   ========================================================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f4f5f4;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #29231e;
+}
+
+.privacy-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 25px 80px;
+    box-sizing: border-box;
+}
+
+.privacy-title {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin: 0 0 40px;
+    color: #29231e;
+}
+
+.privacy-content {
+    background: #ffffff;
+    border-radius: 22px;
+    padding: 45px 50px;
+    box-sizing: border-box;
+
+    box-shadow:
+        0 14px 34px rgba(0, 0, 0, 0.08),
+        0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.privacy-content p {
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: #333;
+    margin: 0 0 16px;
+}
+
+.privacy-content h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 30px 0 12px;
+    color: #29231e;
+    font-family: Georgia, serif;
+}
+
+.privacy-content ul {
+    margin: 0 0 18px;
+    padding-left: 22px;
+}
+
+.privacy-content li {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.privacy-content a {
+    color: #e99b73;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(233, 155, 115, 0.4);
+    transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.privacy-content a:hover {
+    color: #8b5e3c;
+    border-color: #8b5e3c;
+}
+
+.privacy-date {
+    margin-top: 30px;
+    font-size: 0.95rem;
+    color: #777;
+    font-style: italic;
+}
+
+/* Адаптив */
+@media (max-width: 700px) {
+    .privacy-page {
+        padding: 40px 15px 60px;
+    }
+
+    .privacy-title {
+        font-size: 1.9rem;
+    }
+
+    .privacy-content {
+        padding: 28px 22px;
+    }
+}

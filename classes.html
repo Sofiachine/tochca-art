@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Занятия — Точка. Art</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="classes.css">
+    <link rel="stylesheet" href="sale.css">
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header class="header">
+        <a href="index.html" class="logo">
+            <span class="logo-main">Точка. Art</span>
+            <span class="logo-sub">ХУДОЖКА</span>
+        </a>
+        <nav class="navigation">
+            <a href="index.html#about">О НАС</a>
+            <a href="classes.html" class="active">ЗАНЯТИЯ</a>
+            <a href="activity.html">НАША ДЕЯТЕЛЬНОСТЬ</a>
+            <a href="sale.html">ПРОДАЖА КАРТИН</a>
+        </nav>
+    </header>
+
+    <!-- ОСНОВНОЙ БЛОК -->
+    <main class="classes-page">
+        <h1 class="page-title">Наши занятия</h1>
+
+        <div class="cards-grid">
+
+            <!-- 1 -->
+            <article class="card">
+                <div class="card-img-wrapper">
+                    <img src="images/с 3 лет.jpg" alt="Курс Рисование для детей с 3 лет">
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">КУРС «РИСОВАНИЕ ДЛЯ ДЕТЕЙ» С 3 ЛЕТ</h2>
+                    <p class="card-price">1 500 ₽</p>
+                    <p class="card-desc">Увлекательные занятия с элементами нейрогимнастики: акварель, гуашь, уголь. Развитие мелкой моторики и воображения. 60 мин.</p>
+                </div>
+            </article>
+
+            <!-- 2 -->
+            <article class="card">
+                <div class="card-img-wrapper">
+                    <img src="images/с 7 лет.jpg" alt="Группа академического рисования для детей с 7 лет">
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">ГРУППА АКАДЕМИЧЕСКОГО РИСОВАНИЯ ДЛЯ ДЕТЕЙ С 7 ЛЕТ</h2>
+                    <p class="card-price">1 500 ₽</p>
+                    <p class="card-desc">Фундаментальные знания по рисунку, живописи и композиции. Группы до 4 человек, индивидуальный подход. 1,5 ч.</p>
+                </div>
+            </article>
+
+            <!-- 3 -->
+            <article class="card">
+                <div class="card-img-wrapper">
+                    <img src="images/акрил.jpg" alt="Мастер-класс Свободный художник (акрил, холст)">
+                </div>
+                <div class="card-body">
+                    <h2 class="card-title">МАСТЕР-КЛАСС «СВОБОДНЫЙ ХУДОЖНИК» (АКРИЛ, ХОЛСТ)</h2>
+                    <p class="card-price">4 000–7 000 ₽</p>
+                    <p class="card-desc">Создание собственной картины акриловыми красками с нуля от 2 до 4 часов. Все материалы включены.</p>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer" id="contacts">
+        <div class="footer-left">
+            <p class="footer-phone">+7 (951) 465-91-99</p>
+            <p class="footer-phone-note">Тел./MAX/WhatsApp</p>
+
+            <p class="footer-address">
+                <strong>Где нас найти:</strong><br>
+                1 - Москва, Севастопольский проспект 5к3
+            </p>
+
+            <p class="footer-metro">
+                Метро Крымская – 5 минут<br>
+                Метро Верхние котлы – 11–15 минут<br>
+                Метро Нагатинская – 21–30 минут
+            </p>
+
+            <p class="footer-address-second">
+                2 - Загородное шоссе, д. 8а, Москва (школа №630)
+            </p>
+
+            <div class="footer-socials">
+                <a href="https://t.me/tochca_art" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Telegram">
+                    <img src="images/telegram-logo (1).png" alt="Telegram">
+                </a>
+                <a href="https://vk.ru/tochca_art" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="ВКонтакте">
+                    <img src="images/vk-logo.png" alt="ВКонтакте">
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-right">
+            <a href="privacy.html" class="privacy">Политика конфиденциальности</a>
+            <p class="created">Сайт создали: Sofi</p>
+        </div>
+    </footer>
+
+    <!-- МОДАЛЬНОЕ ОКНО УСЛУГИ -->
+    <div class="service-modal" id="serviceModal">
+        <div class="service-box">
+            <button class="service-close" id="serviceClose" type="button" aria-label="Закрыть">×</button>
+
+            <div class="service-content">
+                <div class="service-image">
+                    <img id="serviceImg" src="" alt="">
+                </div>
+
+                <div class="service-info">
+                    <h2 class="service-name" id="serviceName"></h2>
+                    <p class="service-price" id="servicePrice"></p>
+                    <p class="service-desc-short" id="serviceShort"></p>
+
+                    <button type="button" class="sale-button" id="serviceBuy">КУПИТЬ</button>
+                </div>
+            </div>
+
+            <div class="service-description" id="serviceFull"></div>
+        </div>
+    </div>
+
+    <!-- ОКНО "СВЯЗАТЬСЯ" -->
+    <div class="contact-modal" id="contactModal">
+        <div class="contact-box">
+            <button class="contact-close" id="contactClose" type="button" aria-label="Закрыть">×</button>
+
+            <h2 class="contact-title">СВЯЗАТЬСЯ</h2>
+
+            <a href="tel:+79514659199" class="contact-phone">+7 (951) 465-91-99</a>
+            <p class="contact-phone-note">Тел./MAX/WhatsApp</p>
+
+            <div class="contact-socials">
+                <a href="https://t.me/tochca_art" target="_blank" rel="noopener noreferrer" class="social-link tg" aria-label="Telegram">
+                    <img src="images/telegram-logo (1).png" alt="Telegram">
+                </a>
+                <a href="https://vk.ru/tochca_art" target="_blank" rel="noopener noreferrer" class="social-link vk" aria-label="ВКонтакте">
+                    <img src="images/vk-logo.png" alt="ВКонтакте">
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // 3 услуги в том же порядке, что и карточки на странице
+        const services = [
+            {
+                img: 'images/с 3 лет.jpg',
+                name: 'КУРС «РИСОВАНИЕ ДЛЯ ДЕТЕЙ» С 3 ЛЕТ',
+                price: '1 500 ₽',
+                short: 'Увлекательные занятия с элементами нейрогимнастики: акварель, гуашь, уголь. Развитие мелкой моторики и воображения. 60 мин.',
+                full: `Программа увлекательных занятий по рисованию для самых маленьких с элементами нейрогимнастики!
+Разнообразные техники: акварель, гуашь, уголь и др.
+Индивидуальный подход: каждая работа уникальна, и каждый ребенок сумеет раскрыть свой потенциал.
+Развитие навыков: учим основам композиции, цвета и формы, развиваем мелкую моторику и воображение.
+Творческая атмосфера: наши занятия проходят в дружелюбной и вдохновляющей обстановке.
+
+Стоимость занятия – 60 мин./1500 руб.
+Все материалы для занятий предоставляются (краски художественные, акварельная бумага, мольберт, кисточки, фартуки, средства защиты и т.д.).`
+            },
+            {
+                img: 'images/с 7 лет.jpg',
+                name: 'ГРУППА АКАДЕМИЧЕСКОГО РИСОВАНИЯ ДЛЯ ДЕТЕЙ С 7 ЛЕТ',
+                price: '1 500 ₽',
+                short: 'Фундаментальные знания по рисунку, живописи и композиции. Группы до 4 человек, индивидуальный подход. 1,5 ч.',
+                full: `Курс позволит каждому ребенку от 7 лет получить фундаментальные знания по рисунку, живописи и композиции! Занятия проходят в группе до 4 участников! Индивидуальный подход к каждому ребенку!
+
+Стоимость занятия – 1,5 ч./1500 руб.
+Все материалы для занятий предоставляются (краски художественные, акварельная бумага, мольберт, кисточки, фартуки, средства защиты и т.д.)
+Рекомендуем - 1,5 ч./2 раза в неделю.`
+            },
+            {
+                img: 'images/акрил.jpg',
+                name: 'МАСТЕР-КЛАСС «СВОБОДНЫЙ ХУДОЖНИК» (АКРИЛ, ХОЛСТ)',
+                price: '4 000–7 000 ₽',
+                short: 'Создание собственной картины акриловыми красками с нуля от 2 до 4 часов. Все материалы включены.',
+                full: `Такой МК позволит каждому участнику создать собственную картину акриловыми красками абсолютно с нуля от 2 до 4 часов, в зависимости от формата холста. Рисовать акриловыми красками можно любой сюжет!
+В стоимость МК входит:
+- посещение выбранного мастер-класса в день по предварительной записи по телефонам: +7 (951) 465 91 99
+- по итогам мастер-класса каждый участник гарантированно сам нарисует 1 законченную картину;
+- все материалы для создания картины (краски, холст, мольберт, кисточки, фартуки, средства защиты и т.д.).`
+            }
+        ];
+
+        const cards = document.querySelectorAll('.card');
+        const modal = document.getElementById('serviceModal');
+        const imgEl = document.getElementById('serviceImg');
+        const nameEl = document.getElementById('serviceName');
+        const priceEl = document.getElementById('servicePrice');
+        const shortEl = document.getElementById('serviceShort');
+        const fullEl = document.getElementById('serviceFull');
+        const closeBtn = document.getElementById('serviceClose');
+        const buyBtn = document.getElementById('serviceBuy');
+
+        const contactModal = document.getElementById('contactModal');
+        const contactClose = document.getElementById('contactClose');
+
+        function openService(index) {
+            const data = services[index];
+            if (!data) return;
+
+            imgEl.src = data.img;
+            imgEl.alt = data.name;
+            nameEl.textContent = data.name;
+            priceEl.textContent = data.price;
+            shortEl.textContent = data.short;
+            fullEl.textContent = data.full;
+
+            modal.classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeService() {
+            modal.classList.remove('open');
+            document.body.style.overflow = '';
+        }
+
+        cards.forEach((card, index) => {
+            card.style.cursor = 'pointer';
+            card.addEventListener('click', () => openService(index));
+        });
+
+        if (closeBtn) closeBtn.addEventListener('click', closeService);
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeService();
+        });
+
+        if (buyBtn) {
+            buyBtn.addEventListener('click', () => {
+                contactModal.classList.add('open');
+            });
+        }
+
+        if (contactClose) {
+            contactClose.addEventListener('click', () => {
+                contactModal.classList.remove('open');
+            });
+        }
+
+        contactModal.addEventListener('click', (e) => {
+            if (e.target === contactModal) contactModal.classList.remove('open');
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                if (contactModal.classList.contains('open')) contactModal.classList.remove('open');
+                else if (modal.classList.contains('open')) closeService();
+            }
+        });
+    });
+    </script>
+</body>
+</html>
